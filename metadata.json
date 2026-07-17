@@ -1,0 +1,6 @@
+{
+  "name": "Google Sheet Project Dashboard",
+  "description": "แดชบอร์ดแสดงผลข้อมูลโครงการ งบประมาณ ความคืบหน้า และสถานะงานจาก Google Sheet",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
